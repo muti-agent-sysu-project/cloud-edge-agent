@@ -1,0 +1,9 @@
+{
+ "mode": "llama_rpc",
+ "n": 15,
+ "correct": 0,
+ "score": 0.0,
+ "metric": "exact_match",
+ "time_mean_s": 13.19,
+ "time_median_s": 13.13
+}

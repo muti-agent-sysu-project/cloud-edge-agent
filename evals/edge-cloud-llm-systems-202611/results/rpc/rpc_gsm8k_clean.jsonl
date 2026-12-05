@@ -1,0 +1,15 @@
+{"task_id": 0, "output": "", "total_time": 13.45, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "18", "correct": false}
+{"task_id": 1, "output": "", "total_time": 13.0, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "3", "correct": false}
+{"task_id": 2, "output": "", "total_time": 12.95, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "70000", "correct": false}
+{"task_id": 3, "output": "", "total_time": 12.87, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "540", "correct": false}
+{"task_id": 4, "output": "", "total_time": 13.16, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "20", "correct": false}
+{"task_id": 5, "output": "", "total_time": 13.13, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "64", "correct": false}
+{"task_id": 6, "output": "", "total_time": 13.59, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "260", "correct": false}
+{"task_id": 7, "output": "", "total_time": 13.37, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "160", "correct": false}
+{"task_id": 8, "output": "", "total_time": 13.23, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "45", "correct": false}
+{"task_id": 9, "output": "", "total_time": 13.12, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "460", "correct": false}
+{"task_id": 10, "output": "", "total_time": 13.68, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "366", "correct": false}
+{"task_id": 11, "output": "", "total_time": 12.99, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "694", "correct": false}
+{"task_id": 12, "output": "", "total_time": 13.23, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "13", "correct": false}
+{"task_id": 13, "output": "", "total_time": 13.03, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "18", "correct": false}
+{"task_id": 14, "output": "", "total_time": 13.02, "mode": "llama_rpc", "dataset": "gsm8k", "ngl_cloud": 18, "extracted": null, "gold": "60", "correct": false}
