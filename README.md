@@ -76,6 +76,7 @@ PYTHONIOENCODING=utf-8 ./.venv/Scripts/python.exe -m tests.smoke_test --skip-e2e
 
 ## 文档
 
+- [从整题路由到证据分解](docs/从整题路由到证据分解.md) —— 本次端云实验与旧方案的区别、执行流程图，以及准确率、延迟和云用量的同题对照
 - `docs/开发说明.md` —— 完整说明：实测结论、固定项、环境坑、开发约定
 - `docs/接口冻结.md` —— 模块契约，改接口前先读
 - `docs/工作日志.md` —— 进展记录
