@@ -1,0 +1,74 @@
+{
+  "cloud_hf_gsm8k": {
+    "n": 50,
+    "metric": "exact_match",
+    "score": 20.0,
+    "correct": 10
+  },
+  "cloud_hf_openqa": {
+    "n": 0,
+    "metric": "glm_judge_0_10",
+    "score": null,
+    "n_judged": 0
+  },
+  "cloud_local_gsm8k": {
+    "n": 50,
+    "metric": "exact_match",
+    "score": 82.0,
+    "correct": 41
+  },
+  "cloud_local_openqa": {
+    "n": 50,
+    "metric": "glm_judge_0_10",
+    "score": 8.42,
+    "n_judged": 50
+  },
+  "edge_hf_gsm8k": {
+    "n": 30,
+    "metric": "exact_match",
+    "score": 23.33,
+    "correct": 7
+  },
+  "edge_hf_openqa": {
+    "n": 0,
+    "metric": "glm_judge_0_10",
+    "score": null,
+    "n_judged": 0
+  },
+  "edge_local_gsm8k": {
+    "n": 50,
+    "metric": "exact_match",
+    "score": 34.0,
+    "correct": 17
+  },
+  "edge_local_openqa": {
+    "n": 50,
+    "metric": "glm_judge_0_10",
+    "score": 5.0,
+    "n_judged": 50
+  },
+  "glm_gsm8k": {
+    "n": 100,
+    "metric": "exact_match",
+    "score": 99.0,
+    "correct": 99
+  },
+  "glm_openqa": {
+    "n": 50,
+    "metric": "glm_judge_0_10",
+    "score": 8.86,
+    "n_judged": 50
+  },
+  "pipesd_gsm8k": {
+    "n": 48,
+    "metric": "exact_match",
+    "score": 66.67,
+    "correct": 32
+  },
+  "pipesd_openqa": {
+    "n": 49,
+    "metric": "glm_judge_0_10",
+    "score": 6.8,
+    "n_judged": 49
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "mode": "llama_rpc_nothink",
+ "n": 15,
+ "correct": 10,
+ "score": 66.67,
+ "metric": "exact_match",
+ "time_mean_s": 12.68,
+ "time_median_s": 12.05,
+ "ngl_cloud": 18
+}
